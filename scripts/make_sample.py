@@ -10,7 +10,7 @@ for rep in range(5):
         lat = -6.2186 + 150*math.sin(angle)/111320
         lon = 106.8026 + 150*math.cos(angle)/110660
         when = (start+dt.timedelta(seconds=t)).strftime("%Y-%m-%dT%H:%M:%SZ")
-        rows.append(f'<trkpt lat="{lat:.7f}" lon="{lon:.7f}"><time>{when}</time></trkpt>')
+        rows.append(f'<trkpt lat="{lat:.7f}" lon="{lon:.7f}"><time>{when}</time><extensions><power>{270+rep*12+int(14*math.sin(t/4))}</power><cad>{84+rep+int(2*math.sin(t/7))}</cad></extensions></trkpt>')
         t += 1
     t += 90
 out = sys.argv[1] if len(sys.argv) > 1 else "sample.gpx"

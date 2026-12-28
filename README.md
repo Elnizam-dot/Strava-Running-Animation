@@ -3,6 +3,12 @@
 A [Claude](https://claude.com) skill that turns your run's GPX file into an animated vertical video:
 satellite map, speed-coloured route, live pace and stats, interval detection and a summary card.
 
+<p align="center"><img src="docs/demo.gif" width="300" alt="Animasi contoh"></p>
+
+![Pembuka, animasi lari, dan ringkasan](docs/preview.jpg)
+
+<sub>Contoh dari data buatan. Imagery © Esri, Maxar, Earthstar Geographics.</sub>
+
 ## Pakai dengan Claude (Bahasa Indonesia)
 
 1. Export aktivitasmu dari Strava sebagai GPX.
